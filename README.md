@@ -1,5 +1,3 @@
-### Unity Save Service v1.0.0
-
 A simple and lightweight save system for Unity.
 
 ### Features
@@ -16,24 +14,3 @@ A simple and lightweight save system for Unity.
 
 ### Limitations
 - JSON data encryption is not implemented.
-
----
-
-- ### Unity Save Service v1.0.0
-
-Unity için basit ve hafif bir kayıt sistemi.
-
-### Özellikler
-- Zenject entegrasyonu ile geliştirilmiştir.
-- JSON tabanlı veri kaydı.
-- Birden fazla kayıt veri türünü destekler.
-- Özel save class'ları eklenerek kolayca genişletilebilir (yalnızca class desteklenir, struct desteklenmez).
-
-### Kullanım Notları
-- Yeni kayıt türleri için `SaveType` enum'una yeni değerler ekleyin.
-- Yeni veri türleri için save class'ları oluşturun.
-- Eklediğiniz save class'ları ve karşılık gelen `SaveType` değerlerini `InitializeMapping` metodundaki dictionary'ye eklemeyi unutmayın.
-- `SaveService` servisinin Zenject ile `ProjectContext` seviyesinde kullanılması önerilir.
-
-### Kısıtlamalar
-- JSON verileri için şifreleme desteği bulunmamaktadır.
